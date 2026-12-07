@@ -1,0 +1,161 @@
+{
+  "baseline": {
+    "scheduler": "PNDM (SD default)",
+    "steps": 50,
+    "guidance": 7.5
+  },
+  "tuned": {
+    "scheduler": "Euler",
+    "steps": 20,
+    "guidance": 5.0
+  },
+  "eval_seeds": [
+    39,
+    40,
+    41,
+    42
+  ],
+  "heldout_seeds": [
+    41,
+    42
+  ],
+  "cfg_sweep": [
+    {
+      "guidance": 1.0,
+      "clip_mean": 23.065,
+      "clip_std": 3.945,
+      "clip_n": 10,
+      "n_flagged": 0,
+      "saturation": 0.249,
+      "runtime_s": 2.255,
+      "clip_se": 1.248
+    },
+    {
+      "guidance": 3.0,
+      "clip_mean": 24.656,
+      "clip_std": 1.767,
+      "clip_n": 10,
+      "n_flagged": 0,
+      "saturation": 0.285,
+      "runtime_s": 4.085,
+      "clip_se": 0.559
+    },
+    {
+      "guidance": 5.0,
+      "clip_mean": 25.576,
+      "clip_std": 1.745,
+      "clip_n": 10,
+      "n_flagged": 0,
+      "saturation": 0.341,
+      "runtime_s": 4.115,
+      "clip_se": 0.552
+    },
+    {
+      "guidance": 7.5,
+      "clip_mean": 25.464,
+      "clip_std": 1.543,
+      "clip_n": 10,
+      "n_flagged": 0,
+      "saturation": 0.41,
+      "runtime_s": 4.085,
+      "clip_se": 0.488
+    },
+    {
+      "guidance": 10.0,
+      "clip_mean": 25.437,
+      "clip_std": 2.178,
+      "clip_n": 10,
+      "n_flagged": 0,
+      "saturation": 0.459,
+      "runtime_s": 4.08,
+      "clip_se": 0.689
+    },
+    {
+      "guidance": 15.0,
+      "clip_mean": 26.318,
+      "clip_std": 2.658,
+      "clip_n": 10,
+      "n_flagged": 0,
+      "saturation": 0.514,
+      "runtime_s": 4.105,
+      "clip_se": 0.841
+    }
+  ],
+  "baseline_vs_tuned": [
+    {
+      "index": "M1/M2 baseline",
+      "config": "PNDM (SD default), 50 steps, w=7.5",
+      "clip_mean": 25.935,
+      "clip_se": 0.426,
+      "clip_heldout": 25.512,
+      "clip_coco_heldout": 27.903,
+      "saturation": 0.429,
+      "sec_per_img": 8.01,
+      "speedup": 1.0
+    },
+    {
+      "index": "M2 tuned",
+      "config": "Euler, 20 steps, w=5",
+      "clip_mean": 25.988,
+      "clip_se": 0.494,
+      "clip_heldout": 25.829,
+      "clip_coco_heldout": 27.586,
+      "saturation": 0.391,
+      "sec_per_img": 3.372,
+      "speedup": 2.38
+    }
+  ],
+  "unconditional_clip_mean": 9.506,
+  "sanity_check": [
+    {
+      "check": "PNDM (SD default): pipe() vs our loop",
+      "steps": 50,
+      "guidance": 7.5,
+      "mean_diff": 0.628,
+      "max_diff": 86,
+      "pct_pixels_over_5": 1.84
+    },
+    {
+      "check": "Euler: pipe() vs our loop",
+      "steps": 20,
+      "guidance": 5.0,
+      "mean_diff": 0.373,
+      "max_diff": 48,
+      "pct_pixels_over_5": 0.66
+    },
+    {
+      "check": "Euler a: pipe() vs our loop",
+      "steps": 20,
+      "guidance": 5.0,
+      "mean_diff": 0.213,
+      "max_diff": 13,
+      "pct_pixels_over_5": 0.08
+    },
+    {
+      "check": "PNDM: pipe() vs pipe() (GPU floor)",
+      "steps": 50,
+      "guidance": 7.5,
+      "mean_diff": 0.0,
+      "max_diff": 0,
+      "pct_pixels_over_5": 0.0
+    }
+  ],
+  "coco_test_clip": {
+    "baseline": 27.903,
+    "tuned": 27.586,
+    "real": 29.568,
+    "n_captions": 50,
+    "seeds": [
+      39,
+      40
+    ]
+  },
+  "coco_test_paired": {
+    "n_pairs": 99,
+    "mean_diff": -0.302,
+    "ci95": 0.476,
+    "tuned_better": 0.455,
+    "wilcoxon_p": 0.4568
+  },
+  "n_images_generated": 631
+}

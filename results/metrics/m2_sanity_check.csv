@@ -1,0 +1,5 @@
+check,steps,guidance,mean_diff,max_diff,pct_pixels_over_5
+PNDM (SD default): pipe() vs our loop,50,7.5,0.628,86,1.84
+Euler: pipe() vs our loop,20,5.0,0.373,48,0.66
+Euler a: pipe() vs our loop,20,5.0,0.213,13,0.08
+PNDM: pipe() vs pipe() (GPU floor),50,7.5,0.0,0,0.0

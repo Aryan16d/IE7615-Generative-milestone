@@ -1,0 +1,632 @@
+experiment,prompt_id,prompt,seed,scheduler,steps,guidance,clip_score,saturation,runtime_s,flagged,path
+encoder: CLIP,1,a red double-decker bus driving down a busy city street,39,DPM++ 2M Karras,25,7.5,25.81,0.4617,3.94,False,results/samples/m2_tuning/encoder_clip_vs_bert/clip_p01_s39.jpg
+encoder: CLIP,2,two cats sleeping on a blue couch next to a remote control,39,DPM++ 2M Karras,25,7.5,27.16,0.4007,3.94,False,results/samples/m2_tuning/encoder_clip_vs_bert/clip_p02_s39.jpg
+encoder: CLIP,3,a plate with a slice of pizza on the left and a fork on the right,39,DPM++ 2M Karras,25,7.5,23.19,0.3428,3.94,False,results/samples/m2_tuning/encoder_clip_vs_bert/clip_p03_s39.jpg
+encoder: BERT,1,a red double-decker bus driving down a busy city street,39,DPM++ 2M Karras,25,7.5,10.37,0.0614,4.05,False,results/samples/m2_tuning/encoder_clip_vs_bert/bert_p01_s39.jpg
+encoder: BERT,2,two cats sleeping on a blue couch next to a remote control,39,DPM++ 2M Karras,25,7.5,12.27,0.2958,4.05,False,results/samples/m2_tuning/encoder_clip_vs_bert/bert_p02_s39.jpg
+encoder: BERT,3,a plate with a slice of pizza on the left and a fork on the right,39,DPM++ 2M Karras,25,7.5,,,4.05,True,results/samples/m2_tuning/encoder_clip_vs_bert/bert_p03_s39.jpg
+baseline (conditional),1,a red double-decker bus driving down a busy city street,39,PNDM (SD default),50,7.5,26.3,0.4505,8.25,False,results/samples/m2_tuning/baseline/p01_s39.png
+baseline (conditional),2,two cats sleeping on a blue couch next to a remote control,39,PNDM (SD default),50,7.5,30.33,0.4424,8.25,False,results/samples/m2_tuning/baseline/p02_s39.png
+baseline (conditional),3,a plate with a slice of pizza on the left and a fork on the right,39,PNDM (SD default),50,7.5,22.85,0.3092,8.25,False,results/samples/m2_tuning/baseline/p03_s39.png
+baseline (conditional),4,a man riding a surfboard on a large wave at sunset,39,PNDM (SD default),50,7.5,28.05,0.397,8.25,False,results/samples/m2_tuning/baseline/p04_s39.png
+baseline (conditional),5,a bowl of oranges and bananas on a wooden kitchen table,39,PNDM (SD default),50,7.5,25.09,0.3467,8.25,False,results/samples/m2_tuning/baseline/p05_s39.png
+baseline (conditional),1,a red double-decker bus driving down a busy city street,40,PNDM (SD default),50,7.5,24.03,0.3832,7.84,False,results/samples/m2_tuning/baseline/p01_s40.jpg
+baseline (conditional),2,two cats sleeping on a blue couch next to a remote control,40,PNDM (SD default),50,7.5,28.13,0.4568,7.84,False,results/samples/m2_tuning/baseline/p02_s40.jpg
+baseline (conditional),3,a plate with a slice of pizza on the left and a fork on the right,40,PNDM (SD default),50,7.5,26.4,0.37,7.84,False,results/samples/m2_tuning/baseline/p03_s40.jpg
+baseline (conditional),4,a man riding a surfboard on a large wave at sunset,40,PNDM (SD default),50,7.5,25.18,0.3528,7.84,False,results/samples/m2_tuning/baseline/p04_s40.jpg
+baseline (conditional),5,a bowl of oranges and bananas on a wooden kitchen table,40,PNDM (SD default),50,7.5,27.22,0.4549,7.84,False,results/samples/m2_tuning/baseline/p05_s40.jpg
+baseline (conditional),1,a red double-decker bus driving down a busy city street,41,PNDM (SD default),50,7.5,26.51,0.4118,7.99,False,results/samples/m2_tuning/baseline/p01_s41.jpg
+baseline (conditional),2,two cats sleeping on a blue couch next to a remote control,41,PNDM (SD default),50,7.5,25.41,0.5004,7.99,False,results/samples/m2_tuning/baseline/p02_s41.jpg
+baseline (conditional),3,a plate with a slice of pizza on the left and a fork on the right,41,PNDM (SD default),50,7.5,24.07,0.318,7.99,False,results/samples/m2_tuning/baseline/p03_s41.jpg
+baseline (conditional),4,a man riding a surfboard on a large wave at sunset,41,PNDM (SD default),50,7.5,28.32,0.2928,7.99,False,results/samples/m2_tuning/baseline/p04_s41.jpg
+baseline (conditional),5,a bowl of oranges and bananas on a wooden kitchen table,41,PNDM (SD default),50,7.5,27.02,0.6278,7.99,False,results/samples/m2_tuning/baseline/p05_s41.jpg
+baseline (conditional),1,a red double-decker bus driving down a busy city street,42,PNDM (SD default),50,7.5,26.06,0.405,7.96,False,results/samples/m2_tuning/baseline/p01_s42.jpg
+baseline (conditional),2,two cats sleeping on a blue couch next to a remote control,42,PNDM (SD default),50,7.5,25.68,0.4809,7.96,False,results/samples/m2_tuning/baseline/p02_s42.jpg
+baseline (conditional),3,a plate with a slice of pizza on the left and a fork on the right,42,PNDM (SD default),50,7.5,23.85,0.6222,7.96,False,results/samples/m2_tuning/baseline/p03_s42.jpg
+baseline (conditional),4,a man riding a surfboard on a large wave at sunset,42,PNDM (SD default),50,7.5,23.14,0.2923,7.96,False,results/samples/m2_tuning/baseline/p04_s42.jpg
+baseline (conditional),5,a bowl of oranges and bananas on a wooden kitchen table,42,PNDM (SD default),50,7.5,25.06,0.6693,7.96,False,results/samples/m2_tuning/baseline/p05_s42.jpg
+unconditional,1,a red double-decker bus driving down a busy city street,39,PNDM (SD default),50,1.0,10.76,0.1978,4.27,False,results/samples/m2_tuning/baseline/uncond_p01_s39.jpg
+unconditional,2,two cats sleeping on a blue couch next to a remote control,39,PNDM (SD default),50,1.0,14.89,0.1978,4.27,False,results/samples/m2_tuning/baseline/uncond_p02_s39.jpg
+unconditional,3,a plate with a slice of pizza on the left and a fork on the right,39,PNDM (SD default),50,1.0,8.46,0.1978,4.27,False,results/samples/m2_tuning/baseline/uncond_p03_s39.jpg
+unconditional,4,a man riding a surfboard on a large wave at sunset,39,PNDM (SD default),50,1.0,6.09,0.1978,4.27,False,results/samples/m2_tuning/baseline/uncond_p04_s39.jpg
+unconditional,5,a bowl of oranges and bananas on a wooden kitchen table,39,PNDM (SD default),50,1.0,7.33,0.1978,4.27,False,results/samples/m2_tuning/baseline/uncond_p05_s39.jpg
+cfg sweep,1,a red double-decker bus driving down a busy city street,39,DPM++ 2M Karras,25,1.0,25.4,0.2693,2.24,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w1_p01_s39.jpg
+cfg sweep,2,two cats sleeping on a blue couch next to a remote control,39,DPM++ 2M Karras,25,1.0,25.66,0.2139,2.24,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w1_p02_s39.jpg
+cfg sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DPM++ 2M Karras,25,1.0,15.78,0.1498,2.24,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w1_p03_s39.jpg
+cfg sweep,4,a man riding a surfboard on a large wave at sunset,39,DPM++ 2M Karras,25,1.0,26.48,0.1776,2.24,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w1_p04_s39.jpg
+cfg sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DPM++ 2M Karras,25,1.0,22.51,0.1963,2.24,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w1_p05_s39.jpg
+cfg sweep,1,a red double-decker bus driving down a busy city street,39,DPM++ 2M Karras,25,3.0,25.13,0.353,4.07,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w3_p01_s39.jpg
+cfg sweep,2,two cats sleeping on a blue couch next to a remote control,39,DPM++ 2M Karras,25,3.0,26.83,0.3272,4.07,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w3_p02_s39.jpg
+cfg sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DPM++ 2M Karras,25,3.0,23.01,0.2517,4.07,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w3_p03_s39.jpg
+cfg sweep,4,a man riding a surfboard on a large wave at sunset,39,DPM++ 2M Karras,25,3.0,26.5,0.2887,4.07,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w3_p04_s39.jpg
+cfg sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DPM++ 2M Karras,25,3.0,25.36,0.2504,4.07,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w3_p05_s39.jpg
+cfg sweep,1,a red double-decker bus driving down a busy city street,39,DPM++ 2M Karras,25,5.0,25.87,0.4053,4.13,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w5_p01_s39.jpg
+cfg sweep,2,two cats sleeping on a blue couch next to a remote control,39,DPM++ 2M Karras,25,5.0,29.22,0.3825,4.13,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w5_p02_s39.jpg
+cfg sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DPM++ 2M Karras,25,5.0,22.75,0.2794,4.13,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w5_p03_s39.jpg
+cfg sweep,4,a man riding a surfboard on a large wave at sunset,39,DPM++ 2M Karras,25,5.0,26.96,0.3599,4.13,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w5_p04_s39.jpg
+cfg sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DPM++ 2M Karras,25,5.0,25.66,0.3178,4.13,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w5_p05_s39.jpg
+cfg sweep,1,a red double-decker bus driving down a busy city street,39,DPM++ 2M Karras,25,7.5,25.82,0.4617,4.09,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w7.5_p01_s39.jpg
+cfg sweep,2,two cats sleeping on a blue couch next to a remote control,39,DPM++ 2M Karras,25,7.5,27.28,0.401,4.09,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w7.5_p02_s39.jpg
+cfg sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DPM++ 2M Karras,25,7.5,23.22,0.3441,4.09,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w7.5_p03_s39.jpg
+cfg sweep,4,a man riding a surfboard on a large wave at sunset,39,DPM++ 2M Karras,25,7.5,27.84,0.4153,4.09,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w7.5_p04_s39.jpg
+cfg sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DPM++ 2M Karras,25,7.5,26.4,0.3832,4.09,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w7.5_p05_s39.jpg
+cfg sweep,1,a red double-decker bus driving down a busy city street,39,DPM++ 2M Karras,25,10.0,25.31,0.4941,4.07,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w10_p01_s39.jpg
+cfg sweep,2,two cats sleeping on a blue couch next to a remote control,39,DPM++ 2M Karras,25,10.0,28.79,0.4364,4.07,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w10_p02_s39.jpg
+cfg sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DPM++ 2M Karras,25,10.0,22.9,0.376,4.07,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w10_p03_s39.jpg
+cfg sweep,4,a man riding a surfboard on a large wave at sunset,39,DPM++ 2M Karras,25,10.0,28.43,0.4702,4.07,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w10_p04_s39.jpg
+cfg sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DPM++ 2M Karras,25,10.0,26.18,0.4703,4.07,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w10_p05_s39.jpg
+cfg sweep,1,a red double-decker bus driving down a busy city street,39,DPM++ 2M Karras,25,15.0,27.21,0.5273,4.11,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w15_p01_s39.jpg
+cfg sweep,2,two cats sleeping on a blue couch next to a remote control,39,DPM++ 2M Karras,25,15.0,29.37,0.5147,4.11,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w15_p02_s39.jpg
+cfg sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DPM++ 2M Karras,25,15.0,21.99,0.3578,4.11,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w15_p03_s39.jpg
+cfg sweep,4,a man riding a surfboard on a large wave at sunset,39,DPM++ 2M Karras,25,15.0,28.11,0.5109,4.11,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w15_p04_s39.jpg
+cfg sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DPM++ 2M Karras,25,15.0,26.89,0.5924,4.11,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w15_p05_s39.jpg
+cfg sweep,1,a red double-decker bus driving down a busy city street,40,DPM++ 2M Karras,25,1.0,19.29,0.312,2.27,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w1_p01_s40.jpg
+cfg sweep,2,two cats sleeping on a blue couch next to a remote control,40,DPM++ 2M Karras,25,1.0,20.41,0.2804,2.27,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w1_p02_s40.jpg
+cfg sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DPM++ 2M Karras,25,1.0,22.04,0.3298,2.27,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w1_p03_s40.jpg
+cfg sweep,4,a man riding a surfboard on a large wave at sunset,40,DPM++ 2M Karras,25,1.0,23.68,0.1845,2.27,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w1_p04_s40.jpg
+cfg sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DPM++ 2M Karras,25,1.0,29.4,0.3769,2.27,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w1_p05_s40.jpg
+cfg sweep,1,a red double-decker bus driving down a busy city street,40,DPM++ 2M Karras,25,3.0,23.71,0.2764,4.1,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w3_p01_s40.jpg
+cfg sweep,2,two cats sleeping on a blue couch next to a remote control,40,DPM++ 2M Karras,25,3.0,21.03,0.1709,4.1,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w3_p02_s40.jpg
+cfg sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DPM++ 2M Karras,25,3.0,24.03,0.3614,4.1,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w3_p03_s40.jpg
+cfg sweep,4,a man riding a surfboard on a large wave at sunset,40,DPM++ 2M Karras,25,3.0,24.87,0.1788,4.1,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w3_p04_s40.jpg
+cfg sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DPM++ 2M Karras,25,3.0,26.09,0.3949,4.1,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w3_p05_s40.jpg
+cfg sweep,1,a red double-decker bus driving down a busy city street,40,DPM++ 2M Karras,25,5.0,23.88,0.3628,4.1,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w5_p01_s40.jpg
+cfg sweep,2,two cats sleeping on a blue couch next to a remote control,40,DPM++ 2M Karras,25,5.0,25.54,0.2837,4.1,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w5_p02_s40.jpg
+cfg sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DPM++ 2M Karras,25,5.0,25.63,0.3086,4.1,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w5_p03_s40.jpg
+cfg sweep,4,a man riding a surfboard on a large wave at sunset,40,DPM++ 2M Karras,25,5.0,24.48,0.2706,4.1,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w5_p04_s40.jpg
+cfg sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DPM++ 2M Karras,25,5.0,25.77,0.4405,4.1,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w5_p05_s40.jpg
+cfg sweep,1,a red double-decker bus driving down a busy city street,40,DPM++ 2M Karras,25,7.5,24.2,0.4483,4.08,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w7.5_p01_s40.jpg
+cfg sweep,2,two cats sleeping on a blue couch next to a remote control,40,DPM++ 2M Karras,25,7.5,25.53,0.4093,4.08,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w7.5_p02_s40.jpg
+cfg sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DPM++ 2M Karras,25,7.5,25.24,0.3384,4.08,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w7.5_p03_s40.jpg
+cfg sweep,4,a man riding a surfboard on a large wave at sunset,40,DPM++ 2M Karras,25,7.5,23.3,0.3829,4.08,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w7.5_p04_s40.jpg
+cfg sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DPM++ 2M Karras,25,7.5,25.81,0.5163,4.08,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w7.5_p05_s40.jpg
+cfg sweep,1,a red double-decker bus driving down a busy city street,40,DPM++ 2M Karras,25,10.0,23.89,0.4876,4.09,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w10_p01_s40.jpg
+cfg sweep,2,two cats sleeping on a blue couch next to a remote control,40,DPM++ 2M Karras,25,10.0,27.5,0.4776,4.09,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w10_p02_s40.jpg
+cfg sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DPM++ 2M Karras,25,10.0,24.27,0.3614,4.09,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w10_p03_s40.jpg
+cfg sweep,4,a man riding a surfboard on a large wave at sunset,40,DPM++ 2M Karras,25,10.0,23.97,0.4395,4.09,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w10_p04_s40.jpg
+cfg sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DPM++ 2M Karras,25,10.0,23.13,0.5787,4.09,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w10_p05_s40.jpg
+cfg sweep,1,a red double-decker bus driving down a busy city street,40,DPM++ 2M Karras,25,15.0,24.72,0.4908,4.1,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w15_p01_s40.jpg
+cfg sweep,2,two cats sleeping on a blue couch next to a remote control,40,DPM++ 2M Karras,25,15.0,28.67,0.5509,4.1,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w15_p02_s40.jpg
+cfg sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DPM++ 2M Karras,25,15.0,25.08,0.4074,4.1,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w15_p03_s40.jpg
+cfg sweep,4,a man riding a surfboard on a large wave at sunset,40,DPM++ 2M Karras,25,15.0,22.37,0.5216,4.1,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w15_p04_s40.jpg
+cfg sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DPM++ 2M Karras,25,15.0,28.77,0.6624,4.1,False,/content/drive/MyDrive/t2i/m2_sweeps/cfg_sweep/w15_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,PNDM (SD default),10,5.0,26.2,0.3232,1.95,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_10steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,PNDM (SD default),10,5.0,27.0,0.2861,1.95,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_10steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,PNDM (SD default),10,5.0,22.56,0.3187,1.95,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_10steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,PNDM (SD default),10,5.0,27.16,0.2254,1.95,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_10steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,PNDM (SD default),10,5.0,24.9,0.2707,1.95,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_10steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,PNDM (SD default),20,5.0,25.86,0.3946,3.54,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_20steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,PNDM (SD default),20,5.0,27.35,0.3637,3.54,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_20steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,PNDM (SD default),20,5.0,21.59,0.3041,3.54,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_20steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,PNDM (SD default),20,5.0,27.57,0.3082,3.54,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_20steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,PNDM (SD default),20,5.0,25.17,0.2763,3.54,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_20steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,PNDM (SD default),30,5.0,24.74,0.3903,5.04,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_30steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,PNDM (SD default),30,5.0,28.27,0.3679,5.04,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_30steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,PNDM (SD default),30,5.0,20.61,0.328,5.04,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_30steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,PNDM (SD default),30,5.0,27.43,0.3105,5.04,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_30steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,PNDM (SD default),30,5.0,25.23,0.2847,5.04,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_30steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,PNDM (SD default),50,5.0,25.18,0.4015,7.95,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_50steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,PNDM (SD default),50,5.0,29.05,0.3621,7.95,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_50steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,PNDM (SD default),50,5.0,22.61,0.3079,7.95,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_50steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,PNDM (SD default),50,5.0,27.82,0.3382,7.95,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_50steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,PNDM (SD default),50,5.0,25.28,0.3156,7.95,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_50steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,DDIM,10,5.0,25.06,0.2408,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_10steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,DDIM,10,5.0,26.85,0.2423,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_10steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DDIM,10,5.0,20.73,0.2831,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_10steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,DDIM,10,5.0,28.04,0.1713,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_10steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DDIM,10,5.0,24.77,0.2277,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_10steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,DDIM,20,5.0,25.12,0.3273,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_20steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,DDIM,20,5.0,29.26,0.3135,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_20steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DDIM,20,5.0,23.27,0.3181,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_20steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,DDIM,20,5.0,28.2,0.2845,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_20steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DDIM,20,5.0,25.38,0.2514,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_20steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,DDIM,30,5.0,24.84,0.3433,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_30steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,DDIM,30,5.0,29.19,0.3324,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_30steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DDIM,30,5.0,23.36,0.3057,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_30steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,DDIM,30,5.0,27.69,0.2965,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_30steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DDIM,30,5.0,24.48,0.268,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_30steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,DDIM,50,5.0,24.97,0.3702,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_50steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,DDIM,50,5.0,27.42,0.3581,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_50steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DDIM,50,5.0,22.84,0.3026,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_50steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,DDIM,50,5.0,28.19,0.3344,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_50steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DDIM,50,5.0,25.95,0.3062,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_50steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,DDPM,10,5.0,24.96,0.289,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_10steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,DDPM,10,5.0,29.4,0.2521,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_10steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DDPM,10,5.0,24.65,0.3166,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_10steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,DDPM,10,5.0,26.06,0.1554,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_10steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DDPM,10,5.0,26.46,0.3217,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_10steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,DDPM,20,5.0,26.74,0.3349,3.36,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_20steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,DDPM,20,5.0,25.64,0.3248,3.36,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_20steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DDPM,20,5.0,22.42,0.3431,3.36,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_20steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,DDPM,20,5.0,27.11,0.3403,3.36,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_20steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DDPM,20,5.0,26.96,0.3758,3.36,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_20steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,DDPM,30,5.0,25.59,0.3704,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_30steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,DDPM,30,5.0,29.29,0.3534,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_30steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DDPM,30,5.0,23.53,0.3633,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_30steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,DDPM,30,5.0,28.81,0.3789,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_30steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DDPM,30,5.0,23.69,0.394,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_30steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,DDPM,50,5.0,25.24,0.4177,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_50steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,DDPM,50,5.0,27.63,0.3605,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_50steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DDPM,50,5.0,25.16,0.3228,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_50steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,DDPM,50,5.0,27.4,0.3941,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_50steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DDPM,50,5.0,27.35,0.4089,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_50steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,Euler,10,5.0,25.59,0.3162,1.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_10steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,Euler,10,5.0,29.72,0.3515,1.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_10steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,Euler,10,5.0,23.6,0.2904,1.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_10steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,Euler,10,5.0,27.03,0.3343,1.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_10steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,Euler,10,5.0,25.09,0.3972,1.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_10steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,Euler,20,5.0,25.23,0.3394,3.32,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_20steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,Euler,20,5.0,29.56,0.3696,3.32,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_20steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,Euler,20,5.0,22.95,0.2882,3.32,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_20steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,Euler,20,5.0,28.5,0.3498,3.32,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_20steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,Euler,20,5.0,26.52,0.3422,3.32,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_20steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,Euler,30,5.0,25.31,0.353,4.92,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_30steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,Euler,30,5.0,27.17,0.3727,4.92,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_30steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,Euler,30,5.0,22.41,0.2733,4.92,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_30steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,Euler,30,5.0,28.46,0.352,4.92,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_30steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,Euler,30,5.0,26.17,0.3254,4.92,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_30steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,Euler,50,5.0,25.33,0.3716,7.84,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_50steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,Euler,50,5.0,29.09,0.372,7.84,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_50steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,Euler,50,5.0,22.2,0.2696,7.84,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_50steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,Euler,50,5.0,28.11,0.3541,7.84,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_50steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,Euler,50,5.0,25.91,0.3164,7.84,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_50steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,Euler (Karras),10,5.0,25.8,0.295,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_10steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,Euler (Karras),10,5.0,28.13,0.3634,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_10steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,Euler (Karras),10,5.0,25.45,0.2893,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_10steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,Euler (Karras),10,5.0,28.27,0.3338,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_10steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,Euler (Karras),10,5.0,26.44,0.3924,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_10steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,Euler (Karras),20,5.0,25.28,0.3291,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_20steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,Euler (Karras),20,5.0,27.68,0.3597,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_20steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,Euler (Karras),20,5.0,22.9,0.2706,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_20steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,Euler (Karras),20,5.0,28.21,0.3478,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_20steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,Euler (Karras),20,5.0,25.16,0.3344,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_20steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,Euler (Karras),30,5.0,25.18,0.3515,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_30steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,Euler (Karras),30,5.0,27.56,0.3647,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_30steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,Euler (Karras),30,5.0,22.26,0.2741,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_30steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,Euler (Karras),30,5.0,28.29,0.3506,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_30steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,Euler (Karras),30,5.0,25.79,0.3196,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_30steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,Euler (Karras),50,5.0,25.38,0.3706,7.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_50steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,Euler (Karras),50,5.0,29.28,0.3722,7.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_50steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,Euler (Karras),50,5.0,21.84,0.2704,7.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_50steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,Euler (Karras),50,5.0,27.94,0.3533,7.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_50steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,Euler (Karras),50,5.0,25.23,0.3109,7.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_50steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,Euler a,10,5.0,26.51,0.3755,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_10steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,Euler a,10,5.0,23.41,0.3823,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_10steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,Euler a,10,5.0,24.07,0.3071,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_10steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,Euler a,10,5.0,26.22,0.303,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_10steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,Euler a,10,5.0,25.4,0.5566,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_10steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,Euler a,20,5.0,25.23,0.3783,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_20steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,Euler a,20,5.0,27.95,0.3679,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_20steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,Euler a,20,5.0,22.64,0.3541,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_20steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,Euler a,20,5.0,29.23,0.4015,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_20steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,Euler a,20,5.0,25.89,0.4919,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_20steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,Euler a,30,5.0,25.13,0.4076,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_30steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,Euler a,30,5.0,26.8,0.3584,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_30steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,Euler a,30,5.0,25.76,0.3499,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_30steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,Euler a,30,5.0,27.81,0.4065,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_30steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,Euler a,30,5.0,25.66,0.4583,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_30steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,Euler a,50,5.0,24.99,0.4174,7.84,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_50steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,Euler a,50,5.0,25.19,0.3432,7.84,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_50steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,Euler a,50,5.0,25.47,0.334,7.84,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_50steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,Euler a,50,5.0,28.23,0.3988,7.84,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_50steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,Euler a,50,5.0,27.64,0.4368,7.84,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_50steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,DPM++ 2M,10,5.0,24.68,0.3672,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_10steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,DPM++ 2M,10,5.0,28.63,0.3843,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_10steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DPM++ 2M,10,5.0,23.22,0.2763,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_10steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,DPM++ 2M,10,5.0,28.3,0.3341,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_10steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DPM++ 2M,10,5.0,26.01,0.3371,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_10steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,DPM++ 2M,20,5.0,25.7,0.3928,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_20steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,DPM++ 2M,20,5.0,28.87,0.38,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_20steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DPM++ 2M,20,5.0,22.05,0.2694,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_20steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,DPM++ 2M,20,5.0,28.18,0.3495,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_20steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DPM++ 2M,20,5.0,25.98,0.3156,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_20steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,DPM++ 2M,30,5.0,25.44,0.3911,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_30steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,DPM++ 2M,30,5.0,27.89,0.3814,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_30steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DPM++ 2M,30,5.0,22.28,0.2724,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_30steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,DPM++ 2M,30,5.0,27.89,0.3522,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_30steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DPM++ 2M,30,5.0,25.74,0.3148,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_30steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,DPM++ 2M,50,5.0,25.53,0.401,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_50steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,DPM++ 2M,50,5.0,28.87,0.377,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_50steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DPM++ 2M,50,5.0,24.15,0.2856,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_50steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,DPM++ 2M,50,5.0,27.73,0.3576,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_50steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DPM++ 2M,50,5.0,25.47,0.3087,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_50steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,DPM++ 2M Karras,10,5.0,25.51,0.4034,1.79,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_10steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,DPM++ 2M Karras,10,5.0,29.61,0.4059,1.79,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_10steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DPM++ 2M Karras,10,5.0,24.19,0.283,1.79,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_10steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,DPM++ 2M Karras,10,5.0,28.0,0.3439,1.79,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_10steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DPM++ 2M Karras,10,5.0,25.72,0.3088,1.79,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_10steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,DPM++ 2M Karras,20,5.0,25.81,0.4017,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_20steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,DPM++ 2M Karras,20,5.0,28.86,0.3857,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_20steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DPM++ 2M Karras,20,5.0,23.56,0.2695,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_20steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,DPM++ 2M Karras,20,5.0,27.13,0.3583,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_20steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DPM++ 2M Karras,20,5.0,25.56,0.3192,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_20steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,DPM++ 2M Karras,30,5.0,25.71,0.4047,4.89,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_30steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,DPM++ 2M Karras,30,5.0,28.49,0.3812,4.89,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_30steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DPM++ 2M Karras,30,5.0,23.57,0.282,4.89,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_30steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,DPM++ 2M Karras,30,5.0,27.16,0.3606,4.89,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_30steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DPM++ 2M Karras,30,5.0,25.53,0.3169,4.89,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_30steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,39,DPM++ 2M Karras,50,5.0,25.68,0.4081,7.85,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_50steps_p01_s39.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,39,DPM++ 2M Karras,50,5.0,28.69,0.3809,7.85,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_50steps_p02_s39.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,39,DPM++ 2M Karras,50,5.0,23.19,0.3258,7.85,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_50steps_p03_s39.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,39,DPM++ 2M Karras,50,5.0,27.26,0.363,7.85,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_50steps_p04_s39.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,39,DPM++ 2M Karras,50,5.0,25.29,0.3121,7.85,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_50steps_p05_s39.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,PNDM (SD default),10,5.0,25.18,0.3369,1.95,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_10steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,PNDM (SD default),10,5.0,24.14,0.1694,1.95,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_10steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,PNDM (SD default),10,5.0,22.16,0.3611,1.95,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_10steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,PNDM (SD default),10,5.0,26.75,0.1716,1.95,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_10steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,PNDM (SD default),10,5.0,26.12,0.3713,1.95,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_10steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,PNDM (SD default),20,5.0,23.69,0.3176,3.48,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_20steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,PNDM (SD default),20,5.0,25.15,0.2567,3.48,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_20steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,PNDM (SD default),20,5.0,21.62,0.3404,3.48,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_20steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,PNDM (SD default),20,5.0,25.2,0.2539,3.48,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_20steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,PNDM (SD default),20,5.0,26.14,0.3651,3.48,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_20steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,PNDM (SD default),30,5.0,23.87,0.3251,5.04,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_30steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,PNDM (SD default),30,5.0,29.79,0.2329,5.04,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_30steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,PNDM (SD default),30,5.0,25.7,0.3067,5.04,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_30steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,PNDM (SD default),30,5.0,24.4,0.2573,5.04,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_30steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,PNDM (SD default),30,5.0,25.82,0.3789,5.04,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_30steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,PNDM (SD default),50,5.0,23.92,0.3473,7.98,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_50steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,PNDM (SD default),50,5.0,25.28,0.2847,7.98,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_50steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,PNDM (SD default),50,5.0,25.96,0.3128,7.98,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_50steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,PNDM (SD default),50,5.0,24.36,0.2667,7.98,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_50steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,PNDM (SD default),50,5.0,25.53,0.411,7.98,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/pndm_sddefault_50steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,DDIM,10,5.0,24.43,0.2341,1.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_10steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,DDIM,10,5.0,25.39,0.1754,1.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_10steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DDIM,10,5.0,24.72,0.3271,1.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_10steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,DDIM,10,5.0,27.25,0.1189,1.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_10steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DDIM,10,5.0,25.51,0.3702,1.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_10steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,DDIM,20,5.0,23.05,0.2976,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_20steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,DDIM,20,5.0,,,3.34,True,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_20steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DDIM,20,5.0,21.79,0.3218,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_20steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,DDIM,20,5.0,27.09,0.2174,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_20steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DDIM,20,5.0,25.62,0.3993,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_20steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,DDIM,30,5.0,23.45,0.299,4.89,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_30steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,DDIM,30,5.0,,,4.89,True,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_30steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DDIM,30,5.0,23.44,0.3232,4.89,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_30steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,DDIM,30,5.0,25.06,0.2377,4.89,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_30steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DDIM,30,5.0,25.44,0.3993,4.89,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_30steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,DDIM,50,5.0,23.74,0.3228,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_50steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,DDIM,50,5.0,27.64,0.2688,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_50steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DDIM,50,5.0,24.61,0.3062,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_50steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,DDIM,50,5.0,23.94,0.2616,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_50steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DDIM,50,5.0,25.95,0.4288,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddim_50steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,DDPM,10,5.0,24.86,0.2605,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_10steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,DDPM,10,5.0,,,1.81,True,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_10steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DDPM,10,5.0,27.24,0.4435,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_10steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,DDPM,10,5.0,24.3,0.2046,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_10steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DDPM,10,5.0,27.95,0.2886,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_10steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,DDPM,20,5.0,26.86,0.2768,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_20steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,DDPM,20,5.0,,,3.34,True,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_20steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DDPM,20,5.0,26.03,0.5312,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_20steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,DDPM,20,5.0,24.28,0.3422,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_20steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DDPM,20,5.0,25.1,0.3096,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_20steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,DDPM,30,5.0,25.64,0.2762,4.87,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_30steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,DDPM,30,5.0,28.52,0.3907,4.87,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_30steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DDPM,30,5.0,23.88,0.5082,4.87,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_30steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,DDPM,30,5.0,25.09,0.3502,4.87,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_30steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DDPM,30,5.0,25.31,0.3214,4.87,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_30steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,DDPM,50,5.0,27.28,0.3409,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_50steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,DDPM,50,5.0,28.39,0.4389,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_50steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DDPM,50,5.0,24.19,0.4963,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_50steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,DDPM,50,5.0,30.14,0.4589,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_50steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DDPM,50,5.0,26.58,0.4037,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/ddpm_50steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,Euler,10,5.0,23.93,0.3497,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_10steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,Euler,10,5.0,27.44,0.2241,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_10steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,Euler,10,5.0,27.49,0.3816,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_10steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,Euler,10,5.0,24.32,0.2367,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_10steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,Euler,10,5.0,25.66,0.5618,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_10steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,Euler,20,5.0,24.49,0.3289,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_20steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,Euler,20,5.0,29.92,0.2825,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_20steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,Euler,20,5.0,25.84,0.3418,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_20steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,Euler,20,5.0,23.81,0.2558,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_20steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,Euler,20,5.0,24.66,0.4974,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_20steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,Euler,30,5.0,24.14,0.3237,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_30steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,Euler,30,5.0,30.91,0.2894,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_30steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,Euler,30,5.0,26.64,0.3194,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_30steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,Euler,30,5.0,24.26,0.2552,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_30steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,Euler,30,5.0,25.03,0.4842,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_30steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,Euler,50,5.0,23.45,0.3322,7.82,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_50steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,Euler,50,5.0,27.15,0.2673,7.82,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_50steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,Euler,50,5.0,27.28,0.3117,7.82,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_50steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,Euler,50,5.0,24.73,0.2615,7.82,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_50steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,Euler,50,5.0,25.1,0.4677,7.82,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_50steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,Euler (Karras),10,5.0,24.07,0.3207,1.79,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_10steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,Euler (Karras),10,5.0,26.67,0.2589,1.79,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_10steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,Euler (Karras),10,5.0,29.43,0.353,1.79,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_10steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,Euler (Karras),10,5.0,24.22,0.2495,1.79,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_10steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,Euler (Karras),10,5.0,24.65,0.5673,1.79,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_10steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,Euler (Karras),20,5.0,23.32,0.3082,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_20steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,Euler (Karras),20,5.0,29.98,0.2868,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_20steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,Euler (Karras),20,5.0,28.76,0.3155,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_20steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,Euler (Karras),20,5.0,23.6,0.2521,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_20steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,Euler (Karras),20,5.0,25.15,0.4965,3.33,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_20steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,Euler (Karras),30,5.0,23.95,0.3274,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_30steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,Euler (Karras),30,5.0,30.48,0.2975,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_30steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,Euler (Karras),30,5.0,27.04,0.3066,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_30steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,Euler (Karras),30,5.0,24.8,0.2567,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_30steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,Euler (Karras),30,5.0,24.32,0.4751,4.91,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_30steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,Euler (Karras),50,5.0,23.74,0.3245,7.82,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_50steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,Euler (Karras),50,5.0,27.35,0.2748,7.82,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_50steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,Euler (Karras),50,5.0,26.46,0.308,7.82,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_50steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,Euler (Karras),50,5.0,24.8,0.2626,7.82,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_50steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,Euler (Karras),50,5.0,25.31,0.4636,7.82,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/euler_karras_50steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,Euler a,10,5.0,26.48,0.2669,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_10steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,Euler a,10,5.0,,,1.81,True,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_10steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,Euler a,10,5.0,,,1.81,True,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_10steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,Euler a,10,5.0,25.7,0.326,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_10steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,Euler a,10,5.0,25.26,0.5081,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_10steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,Euler a,20,5.0,26.66,0.303,3.35,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_20steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,Euler a,20,5.0,27.39,0.4261,3.35,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_20steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,Euler a,20,5.0,26.82,0.5217,3.35,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_20steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,Euler a,20,5.0,25.05,0.3527,3.35,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_20steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,Euler a,20,5.0,24.43,0.4598,3.35,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_20steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,Euler a,30,5.0,25.18,0.3054,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_30steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,Euler a,30,5.0,27.04,0.4318,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_30steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,Euler a,30,5.0,26.25,0.5326,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_30steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,Euler a,30,5.0,26.09,0.4237,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_30steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,Euler a,30,5.0,27.22,0.4138,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_30steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,Euler a,50,5.0,26.24,0.3364,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_50steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,Euler a,50,5.0,27.23,0.449,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_50steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,Euler a,50,5.0,24.07,0.5503,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_50steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,Euler a,50,5.0,29.32,0.4914,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_50steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,Euler a,50,5.0,26.42,0.4534,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/eulera_50steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,DPM++ 2M,10,5.0,23.92,0.3942,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_10steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,DPM++ 2M,10,5.0,30.0,0.2565,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_10steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DPM++ 2M,10,5.0,27.83,0.3563,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_10steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,DPM++ 2M,10,5.0,24.95,0.2385,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_10steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DPM++ 2M,10,5.0,26.76,0.4964,1.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_10steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,DPM++ 2M,20,5.0,24.25,0.3379,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_20steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,DPM++ 2M,20,5.0,30.88,0.2954,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_20steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DPM++ 2M,20,5.0,24.57,0.3282,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_20steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,DPM++ 2M,20,5.0,24.48,0.2583,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_20steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DPM++ 2M,20,5.0,25.21,0.4641,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_20steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,DPM++ 2M,30,5.0,23.35,0.3523,4.89,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_30steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,DPM++ 2M,30,5.0,26.18,0.2851,4.89,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_30steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DPM++ 2M,30,5.0,28.52,0.3087,4.89,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_30steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,DPM++ 2M,30,5.0,24.89,0.2651,4.89,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_30steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DPM++ 2M,30,5.0,26.43,0.4548,4.89,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_30steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,DPM++ 2M,50,5.0,24.02,0.3438,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_50steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,DPM++ 2M,50,5.0,25.99,0.2851,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_50steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DPM++ 2M,50,5.0,26.97,0.3104,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_50steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,DPM++ 2M,50,5.0,25.02,0.2689,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_50steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DPM++ 2M,50,5.0,26.31,0.4485,7.83,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2m_50steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,DPM++ 2M Karras,10,5.0,24.19,0.4211,1.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_10steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,DPM++ 2M Karras,10,5.0,25.74,0.2556,1.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_10steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DPM++ 2M Karras,10,5.0,24.82,0.3467,1.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_10steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,DPM++ 2M Karras,10,5.0,24.21,0.2537,1.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_10steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DPM++ 2M Karras,10,5.0,26.19,0.469,1.8,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_10steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,DPM++ 2M Karras,20,5.0,23.18,0.366,3.32,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_20steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,DPM++ 2M Karras,20,5.0,25.23,0.2786,3.32,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_20steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DPM++ 2M Karras,20,5.0,25.89,0.3223,3.32,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_20steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,DPM++ 2M Karras,20,5.0,24.79,0.2681,3.32,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_20steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DPM++ 2M Karras,20,5.0,24.2,0.4547,3.32,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_20steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,DPM++ 2M Karras,30,5.0,23.36,0.3555,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_30steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,DPM++ 2M Karras,30,5.0,26.19,0.2877,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_30steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DPM++ 2M Karras,30,5.0,27.05,0.3178,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_30steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,DPM++ 2M Karras,30,5.0,24.77,0.2725,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_30steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DPM++ 2M Karras,30,5.0,25.46,0.4458,4.9,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_30steps_p05_s40.jpg
+scheduler sweep,1,a red double-decker bus driving down a busy city street,40,DPM++ 2M Karras,50,5.0,23.69,0.3434,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_50steps_p01_s40.jpg
+scheduler sweep,2,two cats sleeping on a blue couch next to a remote control,40,DPM++ 2M Karras,50,5.0,26.12,0.2957,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_50steps_p02_s40.jpg
+scheduler sweep,3,a plate with a slice of pizza on the left and a fork on the right,40,DPM++ 2M Karras,50,5.0,27.52,0.3158,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_50steps_p03_s40.jpg
+scheduler sweep,4,a man riding a surfboard on a large wave at sunset,40,DPM++ 2M Karras,50,5.0,25.07,0.2776,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_50steps_p04_s40.jpg
+scheduler sweep,5,a bowl of oranges and bananas on a wooden kitchen table,40,DPM++ 2M Karras,50,5.0,25.67,0.4388,7.81,False,/content/drive/MyDrive/t2i/m2_sweeps/scheduler_sweep/dpmpp2mkarras_50steps_p05_s40.jpg
+final set (tuned),1,a red double-decker bus driving down a busy city street,39,Euler,20,5.0,25.23,0.3394,3.3,False,results/samples/m2_tuning/final_set/p01_s39.jpg
+final set (tuned),2,two cats sleeping on a blue couch next to a remote control,39,Euler,20,5.0,29.56,0.3696,3.3,False,results/samples/m2_tuning/final_set/p02_s39.jpg
+final set (tuned),3,a plate with a slice of pizza on the left and a fork on the right,39,Euler,20,5.0,22.95,0.2882,3.3,False,results/samples/m2_tuning/final_set/p03_s39.jpg
+final set (tuned),4,a man riding a surfboard on a large wave at sunset,39,Euler,20,5.0,28.5,0.3498,3.3,False,results/samples/m2_tuning/final_set/p04_s39.jpg
+final set (tuned),5,a bowl of oranges and bananas on a wooden kitchen table,39,Euler,20,5.0,26.52,0.3422,3.3,False,results/samples/m2_tuning/final_set/p05_s39.jpg
+final set (tuned),1,a red double-decker bus driving down a busy city street,40,Euler,20,5.0,24.49,0.3289,3.56,False,results/samples/m2_tuning/final_set/p01_s40.jpg
+final set (tuned),2,two cats sleeping on a blue couch next to a remote control,40,Euler,20,5.0,29.92,0.2825,3.56,False,results/samples/m2_tuning/final_set/p02_s40.jpg
+final set (tuned),3,a plate with a slice of pizza on the left and a fork on the right,40,Euler,20,5.0,25.84,0.3418,3.56,False,results/samples/m2_tuning/final_set/p03_s40.jpg
+final set (tuned),4,a man riding a surfboard on a large wave at sunset,40,Euler,20,5.0,23.81,0.2558,3.56,False,results/samples/m2_tuning/final_set/p04_s40.jpg
+final set (tuned),5,a bowl of oranges and bananas on a wooden kitchen table,40,Euler,20,5.0,24.66,0.4974,3.56,False,results/samples/m2_tuning/final_set/p05_s40.jpg
+final set (tuned),1,a red double-decker bus driving down a busy city street,41,Euler,20,5.0,24.63,0.3323,3.38,False,results/samples/m2_tuning/final_set/p01_s41.jpg
+final set (tuned),2,two cats sleeping on a blue couch next to a remote control,41,Euler,20,5.0,28.74,0.408,3.38,False,results/samples/m2_tuning/final_set/p02_s41.jpg
+final set (tuned),3,a plate with a slice of pizza on the left and a fork on the right,41,Euler,20,5.0,27.51,0.4328,3.38,False,results/samples/m2_tuning/final_set/p03_s41.jpg
+final set (tuned),4,a man riding a surfboard on a large wave at sunset,41,Euler,20,5.0,28.8,0.2701,3.38,False,results/samples/m2_tuning/final_set/p04_s41.jpg
+final set (tuned),5,a bowl of oranges and bananas on a wooden kitchen table,41,Euler,20,5.0,27.43,0.6259,3.38,False,results/samples/m2_tuning/final_set/p05_s41.jpg
+final set (tuned),1,a red double-decker bus driving down a busy city street,42,Euler,20,5.0,23.91,0.3354,3.25,False,results/samples/m2_tuning/final_set/p01_s42.jpg
+final set (tuned),2,two cats sleeping on a blue couch next to a remote control,42,Euler,20,5.0,24.96,0.4077,3.25,False,results/samples/m2_tuning/final_set/p02_s42.jpg
+final set (tuned),3,a plate with a slice of pizza on the left and a fork on the right,42,Euler,20,5.0,24.53,0.5775,3.25,False,results/samples/m2_tuning/final_set/p03_s42.jpg
+final set (tuned),4,a man riding a surfboard on a large wave at sunset,42,Euler,20,5.0,23.05,0.328,3.25,False,results/samples/m2_tuning/final_set/p04_s42.jpg
+final set (tuned),5,a bowl of oranges and bananas on a wooden kitchen table,42,Euler,20,5.0,24.73,0.7161,3.25,False,results/samples/m2_tuning/final_set/p05_s42.jpg
+coco test (baseline),1,a chihuahua sits in a window display with a price tag.,39,PNDM (SD default),50,7.5,36.77,0.3117,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p01_s39.jpg
+coco test (baseline),2,a woman holding a nintendo wii game controller in her hand.,39,PNDM (SD default),50,7.5,25.06,0.4418,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p02_s39.jpg
+coco test (baseline),3,two girls working outside cooking and cutting pizza.,39,PNDM (SD default),50,7.5,28.13,0.4713,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p03_s39.jpg
+coco test (baseline),4,a hotdog completely loaded with onions and leaves.,39,PNDM (SD default),50,7.5,24.68,0.4437,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p04_s39.jpg
+coco test (baseline),5,a young girl eating a ripe yellow banana.,39,PNDM (SD default),50,7.5,27.19,0.019,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p05_s39.jpg
+coco test (baseline),6,older woman in dress sitting on a park bench.,39,PNDM (SD default),50,7.5,30.74,0.3373,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p06_s39.jpg
+coco test (baseline),7,two preteens standing at the stove cooking green beans.,39,PNDM (SD default),50,7.5,29.28,0.2601,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p07_s39.jpg
+coco test (baseline),8,a young boy swings a plastic bat while wearing a large helmet.,39,PNDM (SD default),50,7.5,28.87,0.0257,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p08_s39.jpg
+coco test (baseline),9,men race on wheeled vehicles towed by a group of husky dogs.,39,PNDM (SD default),50,7.5,33.27,0.231,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p09_s39.jpg
+coco test (baseline),10,two people and a dog are on a sailboat.,39,PNDM (SD default),50,7.5,27.41,0.3087,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p10_s39.jpg
+coco test (baseline),11,a clock tower in a central public area.,39,PNDM (SD default),50,7.5,25.23,0.2552,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p11_s39.jpg
+coco test (baseline),12,"a table covered with various items that include a laptop, tea kettle and plate.",39,PNDM (SD default),50,7.5,25.03,0.2119,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p12_s39.jpg
+coco test (baseline),13,the opened laptop is sitting on the table along with other technological tools.,39,PNDM (SD default),50,7.5,24.0,0.2381,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p13_s39.jpg
+coco test (baseline),14,"a cleared crosswalk in a city on a snowy, slushy day.",39,PNDM (SD default),50,7.5,28.44,0.1331,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p14_s39.jpg
+coco test (baseline),15,a large aircraft is shown in the air.,39,PNDM (SD default),50,7.5,21.47,0.2525,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p15_s39.jpg
+coco test (baseline),16,a cow is standing next to chopped wood looking at the camera.,39,PNDM (SD default),50,7.5,27.0,0.2718,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p16_s39.jpg
+coco test (baseline),17,a man is high in the air as he skateboards on the ramp.,39,PNDM (SD default),50,7.5,24.79,0.3141,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p17_s39.jpg
+coco test (baseline),18,a caged stairway beside a building on a rainy day.,39,PNDM (SD default),50,7.5,25.16,0.0377,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p18_s39.jpg
+coco test (baseline),19,holding a chocolate cupcake with colored sprinkles still in the paper cup.,39,PNDM (SD default),50,7.5,29.53,0.3922,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p19_s39.jpg
+coco test (baseline),20,a woman sitting next to a fire hydrant with a notebook in hand.,39,PNDM (SD default),50,7.5,28.58,0.2431,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p20_s39.jpg
+coco test (baseline),21,a cat sitting in an office chair.,39,PNDM (SD default),50,7.5,29.03,0.1177,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p21_s39.jpg
+coco test (baseline),22,a hand reaching into a box of donuts on a counter.,39,PNDM (SD default),50,7.5,24.79,0.4035,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p22_s39.jpg
+coco test (baseline),23,"a plate of food containing carrots, potatoes and meat.",39,PNDM (SD default),50,7.5,26.53,0.3944,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p23_s39.jpg
+coco test (baseline),24,"an orange room with a bookcase, chairs, and a tv.",39,PNDM (SD default),50,7.5,30.92,0.2919,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p24_s39.jpg
+coco test (baseline),25,a group of three men at a restaurant drinking wine.,39,PNDM (SD default),50,7.5,28.62,0.4367,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p25_s39.jpg
+coco test (baseline),26,obama delivers a speech photoshopped with the ussr flag.,39,PNDM (SD default),50,7.5,26.13,0.3644,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p26_s39.jpg
+coco test (baseline),27,a double decker tour bus with the logo sbs transit.,39,PNDM (SD default),50,7.5,32.08,0.3778,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p27_s39.jpg
+coco test (baseline),28,a guy playing wii in a blurry photo.,39,PNDM (SD default),50,7.5,27.4,0.3578,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p28_s39.jpg
+coco test (baseline),29,"two planes fly over a bridge in sydney, australia, with the sydney opera house in the background.",39,PNDM (SD default),50,7.5,28.64,0.423,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p29_s39.jpg
+coco test (baseline),30,a car is driving through a flooded street.,39,PNDM (SD default),50,7.5,25.85,0.2886,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p30_s39.jpg
+coco test (baseline),31,a cluttered living room with figurines on a display case and photographs on the wall.,39,PNDM (SD default),50,7.5,29.12,0.2812,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p31_s39.jpg
+coco test (baseline),32,a person holds a doughnut with sprinkles on it.,39,PNDM (SD default),50,7.5,28.69,0.4406,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p32_s39.jpg
+coco test (baseline),33,a bunch of carrots on a knife sitting on a cutting board.,39,PNDM (SD default),50,7.5,23.28,0.425,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p33_s39.jpg
+coco test (baseline),34,a grilled chicken sandwich sits beside french fries made with real potatoes.,39,PNDM (SD default),50,7.5,32.12,0.5699,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p34_s39.jpg
+coco test (baseline),35,a cat holding a fake carrot while scratching on a rug.,39,PNDM (SD default),50,7.5,28.98,0.1876,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p35_s39.jpg
+coco test (baseline),36,a bus and a smart car parked outside of a building.,39,PNDM (SD default),50,7.5,19.26,0.4528,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p36_s39.jpg
+coco test (baseline),37,a dark cat hiding in between a laptop.,39,PNDM (SD default),50,7.5,25.71,0.1393,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p37_s39.jpg
+coco test (baseline),38,a cat sleeping with its head resting on a sneaker.,39,PNDM (SD default),50,7.5,24.78,0.1592,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p38_s39.jpg
+coco test (baseline),39,an assortment of broccoli and cauliflower is arranged.,39,PNDM (SD default),50,7.5,27.66,0.505,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p39_s39.jpg
+coco test (baseline),40,a plate is left sitting half eaten with mostly broccoli remaining.,39,PNDM (SD default),50,7.5,26.3,0.2768,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p40_s39.jpg
+coco test (baseline),41,a giraffe splays its front legs while in its enclosure.,39,PNDM (SD default),50,7.5,28.78,0.2064,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p41_s39.jpg
+coco test (baseline),42,small group of sheep being herded by three border collies.,39,PNDM (SD default),50,7.5,26.58,0.3129,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p42_s39.jpg
+coco test (baseline),43,a group of motorcycles on display for a crowd.,39,PNDM (SD default),50,7.5,30.32,0.2579,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p43_s39.jpg
+coco test (baseline),44,two tennis players in blue shirts playing tennis.,39,PNDM (SD default),50,7.5,26.51,0.4483,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p44_s39.jpg
+coco test (baseline),45,a man brushing oil onto a pig in an outdoor oven.,39,PNDM (SD default),50,7.5,31.87,0.3717,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p45_s39.jpg
+coco test (baseline),46,two skiers flipping in the air with people in the background.,39,PNDM (SD default),50,7.5,24.64,0.3766,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p46_s39.jpg
+coco test (baseline),47,an organized baseball match between two teams with the batter swinging.,39,PNDM (SD default),50,7.5,27.72,0.017,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p47_s39.jpg
+coco test (baseline),48,the night sky with the moon and a clock face.,39,PNDM (SD default),50,7.5,24.48,0.4218,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p48_s39.jpg
+coco test (baseline),49,three people in a small boat holding an umbrella.,39,PNDM (SD default),50,7.5,30.87,0.32,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p49_s39.jpg
+coco test (baseline),50,a grandmother looks at her family's pizza dinner.,39,PNDM (SD default),50,7.5,30.56,0.3945,7.96,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p50_s39.jpg
+coco test (baseline),1,a chihuahua sits in a window display with a price tag.,40,PNDM (SD default),50,7.5,34.69,0.488,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p01_s40.jpg
+coco test (baseline),2,a woman holding a nintendo wii game controller in her hand.,40,PNDM (SD default),50,7.5,25.71,0.3752,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p02_s40.jpg
+coco test (baseline),3,two girls working outside cooking and cutting pizza.,40,PNDM (SD default),50,7.5,32.19,0.4872,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p03_s40.jpg
+coco test (baseline),4,a hotdog completely loaded with onions and leaves.,40,PNDM (SD default),50,7.5,29.57,0.6443,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p04_s40.jpg
+coco test (baseline),5,a young girl eating a ripe yellow banana.,40,PNDM (SD default),50,7.5,26.78,0.5551,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p05_s40.jpg
+coco test (baseline),6,older woman in dress sitting on a park bench.,40,PNDM (SD default),50,7.5,30.74,0.5254,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p06_s40.jpg
+coco test (baseline),7,two preteens standing at the stove cooking green beans.,40,PNDM (SD default),50,7.5,31.36,0.4952,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p07_s40.jpg
+coco test (baseline),8,a young boy swings a plastic bat while wearing a large helmet.,40,PNDM (SD default),50,7.5,28.33,0.3237,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p08_s40.jpg
+coco test (baseline),9,men race on wheeled vehicles towed by a group of husky dogs.,40,PNDM (SD default),50,7.5,35.99,0.4026,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p09_s40.jpg
+coco test (baseline),10,two people and a dog are on a sailboat.,40,PNDM (SD default),50,7.5,25.02,0.349,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p10_s40.jpg
+coco test (baseline),11,a clock tower in a central public area.,40,PNDM (SD default),50,7.5,26.74,0.3714,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p11_s40.jpg
+coco test (baseline),12,"a table covered with various items that include a laptop, tea kettle and plate.",40,PNDM (SD default),50,7.5,30.66,0.571,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p12_s40.jpg
+coco test (baseline),13,the opened laptop is sitting on the table along with other technological tools.,40,PNDM (SD default),50,7.5,23.06,0.4465,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p13_s40.jpg
+coco test (baseline),14,"a cleared crosswalk in a city on a snowy, slushy day.",40,PNDM (SD default),50,7.5,26.84,0.1286,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p14_s40.jpg
+coco test (baseline),15,a large aircraft is shown in the air.,40,PNDM (SD default),50,7.5,21.18,0.148,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p15_s40.jpg
+coco test (baseline),16,a cow is standing next to chopped wood looking at the camera.,40,PNDM (SD default),50,7.5,23.84,0.5061,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p16_s40.jpg
+coco test (baseline),17,a man is high in the air as he skateboards on the ramp.,40,PNDM (SD default),50,7.5,29.48,0.3292,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p17_s40.jpg
+coco test (baseline),18,a caged stairway beside a building on a rainy day.,40,PNDM (SD default),50,7.5,25.97,0.0921,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p18_s40.jpg
+coco test (baseline),19,holding a chocolate cupcake with colored sprinkles still in the paper cup.,40,PNDM (SD default),50,7.5,32.94,0.1686,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p19_s40.jpg
+coco test (baseline),20,a woman sitting next to a fire hydrant with a notebook in hand.,40,PNDM (SD default),50,7.5,36.12,0.2757,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p20_s40.jpg
+coco test (baseline),21,a cat sitting in an office chair.,40,PNDM (SD default),50,7.5,28.75,0.314,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p21_s40.jpg
+coco test (baseline),22,a hand reaching into a box of donuts on a counter.,40,PNDM (SD default),50,7.5,24.14,0.5253,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p22_s40.jpg
+coco test (baseline),23,"a plate of food containing carrots, potatoes and meat.",40,PNDM (SD default),50,7.5,29.42,0.2445,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p23_s40.jpg
+coco test (baseline),24,"an orange room with a bookcase, chairs, and a tv.",40,PNDM (SD default),50,7.5,33.04,0.5944,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p24_s40.jpg
+coco test (baseline),25,a group of three men at a restaurant drinking wine.,40,PNDM (SD default),50,7.5,27.12,0.4282,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p25_s40.jpg
+coco test (baseline),26,obama delivers a speech photoshopped with the ussr flag.,40,PNDM (SD default),50,7.5,26.99,0.4995,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p26_s40.jpg
+coco test (baseline),27,a double decker tour bus with the logo sbs transit.,40,PNDM (SD default),50,7.5,31.79,0.4364,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p27_s40.jpg
+coco test (baseline),28,a guy playing wii in a blurry photo.,40,PNDM (SD default),50,7.5,26.47,0.5743,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p28_s40.jpg
+coco test (baseline),29,"two planes fly over a bridge in sydney, australia, with the sydney opera house in the background.",40,PNDM (SD default),50,7.5,26.83,0.5924,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p29_s40.jpg
+coco test (baseline),30,a car is driving through a flooded street.,40,PNDM (SD default),50,7.5,25.13,0.4056,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p30_s40.jpg
+coco test (baseline),31,a cluttered living room with figurines on a display case and photographs on the wall.,40,PNDM (SD default),50,7.5,27.94,0.4057,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p31_s40.jpg
+coco test (baseline),32,a person holds a doughnut with sprinkles on it.,40,PNDM (SD default),50,7.5,29.88,0.5209,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p32_s40.jpg
+coco test (baseline),33,a bunch of carrots on a knife sitting on a cutting board.,40,PNDM (SD default),50,7.5,25.27,0.5952,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p33_s40.jpg
+coco test (baseline),34,a grilled chicken sandwich sits beside french fries made with real potatoes.,40,PNDM (SD default),50,7.5,31.49,0.6595,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p34_s40.jpg
+coco test (baseline),35,a cat holding a fake carrot while scratching on a rug.,40,PNDM (SD default),50,7.5,29.45,0.4116,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p35_s40.jpg
+coco test (baseline),36,a bus and a smart car parked outside of a building.,40,PNDM (SD default),50,7.5,28.88,0.4195,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p36_s40.jpg
+coco test (baseline),37,a dark cat hiding in between a laptop.,40,PNDM (SD default),50,7.5,20.71,0.1873,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p37_s40.jpg
+coco test (baseline),38,a cat sleeping with its head resting on a sneaker.,40,PNDM (SD default),50,7.5,22.36,0.2311,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p38_s40.jpg
+coco test (baseline),39,an assortment of broccoli and cauliflower is arranged.,40,PNDM (SD default),50,7.5,28.74,0.5296,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p39_s40.jpg
+coco test (baseline),40,a plate is left sitting half eaten with mostly broccoli remaining.,40,PNDM (SD default),50,7.5,24.16,0.2187,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p40_s40.jpg
+coco test (baseline),41,a giraffe splays its front legs while in its enclosure.,40,PNDM (SD default),50,7.5,28.04,0.464,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p41_s40.jpg
+coco test (baseline),42,small group of sheep being herded by three border collies.,40,PNDM (SD default),50,7.5,27.98,0.5011,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p42_s40.jpg
+coco test (baseline),43,a group of motorcycles on display for a crowd.,40,PNDM (SD default),50,7.5,29.58,0.3522,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p43_s40.jpg
+coco test (baseline),44,two tennis players in blue shirts playing tennis.,40,PNDM (SD default),50,7.5,28.27,0.3756,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p44_s40.jpg
+coco test (baseline),45,a man brushing oil onto a pig in an outdoor oven.,40,PNDM (SD default),50,7.5,29.64,0.3957,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p45_s40.jpg
+coco test (baseline),46,two skiers flipping in the air with people in the background.,40,PNDM (SD default),50,7.5,24.4,0.3807,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p46_s40.jpg
+coco test (baseline),47,an organized baseball match between two teams with the batter swinging.,40,PNDM (SD default),50,7.5,23.49,0.6041,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p47_s40.jpg
+coco test (baseline),48,the night sky with the moon and a clock face.,40,PNDM (SD default),50,7.5,29.51,0.3847,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p48_s40.jpg
+coco test (baseline),49,three people in a small boat holding an umbrella.,40,PNDM (SD default),50,7.5,33.71,0.2976,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p49_s40.jpg
+coco test (baseline),50,a grandmother looks at her family's pizza dinner.,40,PNDM (SD default),50,7.5,31.08,0.5228,7.99,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_baseline_p50_s40.jpg
+coco test (tuned),1,a chihuahua sits in a window display with a price tag.,39,Euler,20,5.0,33.83,0.2071,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p01_s39.jpg
+coco test (tuned),2,a woman holding a nintendo wii game controller in her hand.,39,Euler,20,5.0,22.33,0.2822,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p02_s39.jpg
+coco test (tuned),3,two girls working outside cooking and cutting pizza.,39,Euler,20,5.0,27.91,0.3389,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p03_s39.jpg
+coco test (tuned),4,a hotdog completely loaded with onions and leaves.,39,Euler,20,5.0,24.78,0.3982,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p04_s39.jpg
+coco test (tuned),5,a young girl eating a ripe yellow banana.,39,Euler,20,5.0,25.79,0.0183,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p05_s39.jpg
+coco test (tuned),6,older woman in dress sitting on a park bench.,39,Euler,20,5.0,33.57,0.234,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p06_s39.jpg
+coco test (tuned),7,two preteens standing at the stove cooking green beans.,39,Euler,20,5.0,27.94,0.2037,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p07_s39.jpg
+coco test (tuned),8,a young boy swings a plastic bat while wearing a large helmet.,39,Euler,20,5.0,28.7,0.0181,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p08_s39.jpg
+coco test (tuned),9,men race on wheeled vehicles towed by a group of husky dogs.,39,Euler,20,5.0,31.04,0.1581,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p09_s39.jpg
+coco test (tuned),10,two people and a dog are on a sailboat.,39,Euler,20,5.0,26.8,0.2367,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p10_s39.jpg
+coco test (tuned),11,a clock tower in a central public area.,39,Euler,20,5.0,29.78,0.1699,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p11_s39.jpg
+coco test (tuned),12,"a table covered with various items that include a laptop, tea kettle and plate.",39,Euler,20,5.0,29.42,0.1548,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p12_s39.jpg
+coco test (tuned),13,the opened laptop is sitting on the table along with other technological tools.,39,Euler,20,5.0,24.49,0.2257,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p13_s39.jpg
+coco test (tuned),14,"a cleared crosswalk in a city on a snowy, slushy day.",39,Euler,20,5.0,27.54,0.1125,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p14_s39.jpg
+coco test (tuned),15,a large aircraft is shown in the air.,39,Euler,20,5.0,21.9,0.2263,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p15_s39.jpg
+coco test (tuned),16,a cow is standing next to chopped wood looking at the camera.,39,Euler,20,5.0,24.88,0.2551,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p16_s39.jpg
+coco test (tuned),17,a man is high in the air as he skateboards on the ramp.,39,Euler,20,5.0,28.32,0.1639,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p17_s39.jpg
+coco test (tuned),18,a caged stairway beside a building on a rainy day.,39,Euler,20,5.0,23.39,0.0377,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p18_s39.jpg
+coco test (tuned),19,holding a chocolate cupcake with colored sprinkles still in the paper cup.,39,Euler,20,5.0,29.4,0.4092,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p19_s39.jpg
+coco test (tuned),20,a woman sitting next to a fire hydrant with a notebook in hand.,39,Euler,20,5.0,22.91,0.231,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p20_s39.jpg
+coco test (tuned),21,a cat sitting in an office chair.,39,Euler,20,5.0,27.15,0.0763,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p21_s39.jpg
+coco test (tuned),22,a hand reaching into a box of donuts on a counter.,39,Euler,20,5.0,24.76,0.2452,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p22_s39.jpg
+coco test (tuned),23,"a plate of food containing carrots, potatoes and meat.",39,Euler,20,5.0,25.23,0.4,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p23_s39.jpg
+coco test (tuned),24,"an orange room with a bookcase, chairs, and a tv.",39,Euler,20,5.0,30.86,0.2478,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p24_s39.jpg
+coco test (tuned),25,a group of three men at a restaurant drinking wine.,39,Euler,20,5.0,27.93,0.3291,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p25_s39.jpg
+coco test (tuned),26,obama delivers a speech photoshopped with the ussr flag.,39,Euler,20,5.0,22.42,0.277,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p26_s39.jpg
+coco test (tuned),27,a double decker tour bus with the logo sbs transit.,39,Euler,20,5.0,30.85,0.2778,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p27_s39.jpg
+coco test (tuned),28,a guy playing wii in a blurry photo.,39,Euler,20,5.0,27.02,0.2428,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p28_s39.jpg
+coco test (tuned),29,"two planes fly over a bridge in sydney, australia, with the sydney opera house in the background.",39,Euler,20,5.0,25.91,0.3367,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p29_s39.jpg
+coco test (tuned),30,a car is driving through a flooded street.,39,Euler,20,5.0,27.65,0.2162,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p30_s39.jpg
+coco test (tuned),31,a cluttered living room with figurines on a display case and photographs on the wall.,39,Euler,20,5.0,28.91,0.2248,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p31_s39.jpg
+coco test (tuned),32,a person holds a doughnut with sprinkles on it.,39,Euler,20,5.0,27.68,0.3798,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p32_s39.jpg
+coco test (tuned),33,a bunch of carrots on a knife sitting on a cutting board.,39,Euler,20,5.0,24.16,0.3509,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p33_s39.jpg
+coco test (tuned),34,a grilled chicken sandwich sits beside french fries made with real potatoes.,39,Euler,20,5.0,28.17,0.5111,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p34_s39.jpg
+coco test (tuned),35,a cat holding a fake carrot while scratching on a rug.,39,Euler,20,5.0,29.36,0.2184,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p35_s39.jpg
+coco test (tuned),36,a bus and a smart car parked outside of a building.,39,Euler,20,5.0,18.76,0.2989,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p36_s39.jpg
+coco test (tuned),37,a dark cat hiding in between a laptop.,39,Euler,20,5.0,25.9,0.0893,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p37_s39.jpg
+coco test (tuned),38,a cat sleeping with its head resting on a sneaker.,39,Euler,20,5.0,24.12,0.1018,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p38_s39.jpg
+coco test (tuned),39,an assortment of broccoli and cauliflower is arranged.,39,Euler,20,5.0,27.65,0.4063,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p39_s39.jpg
+coco test (tuned),40,a plate is left sitting half eaten with mostly broccoli remaining.,39,Euler,20,5.0,26.85,0.2983,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p40_s39.jpg
+coco test (tuned),41,a giraffe splays its front legs while in its enclosure.,39,Euler,20,5.0,28.24,0.1633,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p41_s39.jpg
+coco test (tuned),42,small group of sheep being herded by three border collies.,39,Euler,20,5.0,25.79,0.2221,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p42_s39.jpg
+coco test (tuned),43,a group of motorcycles on display for a crowd.,39,Euler,20,5.0,30.7,0.1681,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p43_s39.jpg
+coco test (tuned),44,two tennis players in blue shirts playing tennis.,39,Euler,20,5.0,27.97,0.3903,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p44_s39.jpg
+coco test (tuned),45,a man brushing oil onto a pig in an outdoor oven.,39,Euler,20,5.0,34.78,0.2908,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p45_s39.jpg
+coco test (tuned),46,two skiers flipping in the air with people in the background.,39,Euler,20,5.0,22.18,0.2904,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p46_s39.jpg
+coco test (tuned),47,an organized baseball match between two teams with the batter swinging.,39,Euler,20,5.0,29.81,0.0151,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p47_s39.jpg
+coco test (tuned),48,the night sky with the moon and a clock face.,39,Euler,20,5.0,27.63,0.3608,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p48_s39.jpg
+coco test (tuned),49,three people in a small boat holding an umbrella.,39,Euler,20,5.0,31.72,0.2935,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p49_s39.jpg
+coco test (tuned),50,a grandmother looks at her family's pizza dinner.,39,Euler,20,5.0,32.65,0.3744,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p50_s39.jpg
+coco test (tuned),1,a chihuahua sits in a window display with a price tag.,40,Euler,20,5.0,35.77,0.3943,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p01_s40.jpg
+coco test (tuned),2,a woman holding a nintendo wii game controller in her hand.,40,Euler,20,5.0,26.97,0.3504,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p02_s40.jpg
+coco test (tuned),3,two girls working outside cooking and cutting pizza.,40,Euler,20,5.0,29.84,0.4154,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p03_s40.jpg
+coco test (tuned),4,a hotdog completely loaded with onions and leaves.,40,Euler,20,5.0,31.63,0.6166,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p04_s40.jpg
+coco test (tuned),5,a young girl eating a ripe yellow banana.,40,Euler,20,5.0,27.44,0.5109,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p05_s40.jpg
+coco test (tuned),6,older woman in dress sitting on a park bench.,40,Euler,20,5.0,28.68,0.4879,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p06_s40.jpg
+coco test (tuned),7,two preteens standing at the stove cooking green beans.,40,Euler,20,5.0,28.07,0.3286,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p07_s40.jpg
+coco test (tuned),8,a young boy swings a plastic bat while wearing a large helmet.,40,Euler,20,5.0,22.9,0.2685,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p08_s40.jpg
+coco test (tuned),9,men race on wheeled vehicles towed by a group of husky dogs.,40,Euler,20,5.0,33.77,0.3567,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p09_s40.jpg
+coco test (tuned),10,two people and a dog are on a sailboat.,40,Euler,20,5.0,26.78,0.319,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p10_s40.jpg
+coco test (tuned),11,a clock tower in a central public area.,40,Euler,20,5.0,27.47,0.307,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p11_s40.jpg
+coco test (tuned),12,"a table covered with various items that include a laptop, tea kettle and plate.",40,Euler,20,5.0,30.02,0.4669,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p12_s40.jpg
+coco test (tuned),13,the opened laptop is sitting on the table along with other technological tools.,40,Euler,20,5.0,24.0,0.4023,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p13_s40.jpg
+coco test (tuned),14,"a cleared crosswalk in a city on a snowy, slushy day.",40,Euler,20,5.0,27.93,0.1214,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p14_s40.jpg
+coco test (tuned),15,a large aircraft is shown in the air.,40,Euler,20,5.0,24.55,0.1353,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p15_s40.jpg
+coco test (tuned),16,a cow is standing next to chopped wood looking at the camera.,40,Euler,20,5.0,24.82,0.4541,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p16_s40.jpg
+coco test (tuned),17,a man is high in the air as he skateboards on the ramp.,40,Euler,20,5.0,26.72,0.2697,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p17_s40.jpg
+coco test (tuned),18,a caged stairway beside a building on a rainy day.,40,Euler,20,5.0,25.43,0.0448,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p18_s40.jpg
+coco test (tuned),19,holding a chocolate cupcake with colored sprinkles still in the paper cup.,40,Euler,20,5.0,32.1,0.2496,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p19_s40.jpg
+coco test (tuned),20,a woman sitting next to a fire hydrant with a notebook in hand.,40,Euler,20,5.0,26.42,0.2438,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p20_s40.jpg
+coco test (tuned),21,a cat sitting in an office chair.,40,Euler,20,5.0,28.88,0.2611,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p21_s40.jpg
+coco test (tuned),22,a hand reaching into a box of donuts on a counter.,40,Euler,20,5.0,26.09,0.4562,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p22_s40.jpg
+coco test (tuned),23,"a plate of food containing carrots, potatoes and meat.",40,Euler,20,5.0,29.01,0.3705,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p23_s40.jpg
+coco test (tuned),24,"an orange room with a bookcase, chairs, and a tv.",40,Euler,20,5.0,33.99,0.5738,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p24_s40.jpg
+coco test (tuned),25,a group of three men at a restaurant drinking wine.,40,Euler,20,5.0,27.61,0.3435,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p25_s40.jpg
+coco test (tuned),26,obama delivers a speech photoshopped with the ussr flag.,40,Euler,20,5.0,30.65,0.3644,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p26_s40.jpg
+coco test (tuned),27,a double decker tour bus with the logo sbs transit.,40,Euler,20,5.0,32.47,0.3371,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p27_s40.jpg
+coco test (tuned),28,a guy playing wii in a blurry photo.,40,Euler,20,5.0,26.47,0.5054,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p28_s40.jpg
+coco test (tuned),29,"two planes fly over a bridge in sydney, australia, with the sydney opera house in the background.",40,Euler,20,5.0,29.46,0.468,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p29_s40.jpg
+coco test (tuned),30,a car is driving through a flooded street.,40,Euler,20,5.0,25.18,0.3013,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p30_s40.jpg
+coco test (tuned),31,a cluttered living room with figurines on a display case and photographs on the wall.,40,Euler,20,5.0,28.03,0.3494,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p31_s40.jpg
+coco test (tuned),32,a person holds a doughnut with sprinkles on it.,40,Euler,20,5.0,32.42,0.4773,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p32_s40.jpg
+coco test (tuned),33,a bunch of carrots on a knife sitting on a cutting board.,40,Euler,20,5.0,26.88,0.4433,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p33_s40.jpg
+coco test (tuned),34,a grilled chicken sandwich sits beside french fries made with real potatoes.,40,Euler,20,5.0,27.99,0.6532,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p34_s40.jpg
+coco test (tuned),35,a cat holding a fake carrot while scratching on a rug.,40,Euler,20,5.0,,,3.34,True,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p35_s40.jpg
+coco test (tuned),36,a bus and a smart car parked outside of a building.,40,Euler,20,5.0,26.61,0.2869,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p36_s40.jpg
+coco test (tuned),37,a dark cat hiding in between a laptop.,40,Euler,20,5.0,21.12,0.0685,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p37_s40.jpg
+coco test (tuned),38,a cat sleeping with its head resting on a sneaker.,40,Euler,20,5.0,26.18,0.2288,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p38_s40.jpg
+coco test (tuned),39,an assortment of broccoli and cauliflower is arranged.,40,Euler,20,5.0,27.88,0.5628,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p39_s40.jpg
+coco test (tuned),40,a plate is left sitting half eaten with mostly broccoli remaining.,40,Euler,20,5.0,23.88,0.3292,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p40_s40.jpg
+coco test (tuned),41,a giraffe splays its front legs while in its enclosure.,40,Euler,20,5.0,27.26,0.4456,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p41_s40.jpg
+coco test (tuned),42,small group of sheep being herded by three border collies.,40,Euler,20,5.0,28.54,0.4347,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p42_s40.jpg
+coco test (tuned),43,a group of motorcycles on display for a crowd.,40,Euler,20,5.0,29.86,0.238,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p43_s40.jpg
+coco test (tuned),44,two tennis players in blue shirts playing tennis.,40,Euler,20,5.0,28.1,0.3151,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p44_s40.jpg
+coco test (tuned),45,a man brushing oil onto a pig in an outdoor oven.,40,Euler,20,5.0,24.97,0.3525,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p45_s40.jpg
+coco test (tuned),46,two skiers flipping in the air with people in the background.,40,Euler,20,5.0,24.37,0.2944,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p46_s40.jpg
+coco test (tuned),47,an organized baseball match between two teams with the batter swinging.,40,Euler,20,5.0,22.62,0.4098,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p47_s40.jpg
+coco test (tuned),48,the night sky with the moon and a clock face.,40,Euler,20,5.0,20.02,0.2563,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p48_s40.jpg
+coco test (tuned),49,three people in a small boat holding an umbrella.,40,Euler,20,5.0,33.43,0.175,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p49_s40.jpg
+coco test (tuned),50,a grandmother looks at her family's pizza dinner.,40,Euler,20,5.0,32.21,0.44,3.34,False,/content/drive/MyDrive/t2i/m2_sweeps/coco_test/coco_tuned_p50_s40.jpg
