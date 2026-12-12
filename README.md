@@ -1,5 +1,4 @@
 # From Words to Worlds: Text-to-Image Generation
-# From Words to Worlds: Text-to-Image Generation
 
 **IE 7615 — Generative AI** · Northeastern University
 
